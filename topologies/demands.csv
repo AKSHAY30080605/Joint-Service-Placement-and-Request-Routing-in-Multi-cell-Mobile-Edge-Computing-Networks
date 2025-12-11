@@ -1,0 +1,6 @@
+Source,Destination,Bandwidth
+ServiceA,ServiceB,10
+ServiceA,ServiceC,5
+ServiceB,ServiceC,8
+ServiceC,ServiceD,12
+ServiceD,ServiceA,4

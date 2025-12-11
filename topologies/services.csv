@@ -1,0 +1,5 @@
+name,storageReq,computeReq,ramReq,instances
+ServiceA,10,15,5,1
+ServiceB,20,10,5,1
+ServiceC,15,20,10,1
+ServiceD,10,15,5,1
